@@ -1,0 +1,14 @@
+C:\Users\JOSCE\OneDrive\Área de Trabalho\códigos\Academico\bin\Debug\net10.0\Academico.exe
+C:\Users\JOSCE\OneDrive\Área de Trabalho\códigos\Academico\bin\Debug\net10.0\Academico.deps.json
+C:\Users\JOSCE\OneDrive\Área de Trabalho\códigos\Academico\bin\Debug\net10.0\Academico.runtimeconfig.json
+C:\Users\JOSCE\OneDrive\Área de Trabalho\códigos\Academico\bin\Debug\net10.0\Academico.dll
+C:\Users\JOSCE\OneDrive\Área de Trabalho\códigos\Academico\bin\Debug\net10.0\Academico.pdb
+C:\Users\JOSCE\OneDrive\Área de Trabalho\códigos\Academico\obj\Debug\net10.0\Academico.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JOSCE\OneDrive\Área de Trabalho\códigos\Academico\obj\Debug\net10.0\Academico.AssemblyInfoInputs.cache
+C:\Users\JOSCE\OneDrive\Área de Trabalho\códigos\Academico\obj\Debug\net10.0\Academico.AssemblyInfo.cs
+C:\Users\JOSCE\OneDrive\Área de Trabalho\códigos\Academico\obj\Debug\net10.0\Academico.csproj.CoreCompileInputs.cache
+C:\Users\JOSCE\OneDrive\Área de Trabalho\códigos\Academico\obj\Debug\net10.0\Academico.dll
+C:\Users\JOSCE\OneDrive\Área de Trabalho\códigos\Academico\obj\Debug\net10.0\refint\Academico.dll
+C:\Users\JOSCE\OneDrive\Área de Trabalho\códigos\Academico\obj\Debug\net10.0\Academico.pdb
+C:\Users\JOSCE\OneDrive\Área de Trabalho\códigos\Academico\obj\Debug\net10.0\Academico.genruntimeconfig.cache
+C:\Users\JOSCE\OneDrive\Área de Trabalho\códigos\Academico\obj\Debug\net10.0\ref\Academico.dll
