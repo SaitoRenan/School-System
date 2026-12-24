@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sistema Escolar</title>
+    <meta name="description" content="Turmas, matrículas, notas, faltas e boletim.">
+    <link rel="icon" href="icone.svg">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+    <a class="marca" href="#boletim">Sistema Escolar</a>
+    <nav aria-label="Principal">
+        <a href="#boletim">Boletim</a>
+        <a href="#turmas" data-entrou hidden>Turmas</a>
+        <a href="#cursos" data-entrou hidden>Cursos</a>
+        <a href="#alunos" data-entrou hidden>Alunos</a>
+        <a href="#equipe" data-entrou hidden>Equipe</a>
+    </nav>
+    <div id="conta"></div>
+</header>
+
+<!-- O JavaScript desenha cada tela aqui dentro -->
+<main id="tela"><p>Abrindo…</p></main>
+
+<!-- Uma janela só, usada por todos os formulários -->
+<dialog id="janela"></dialog>
+<div id="aviso" role="status"></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
