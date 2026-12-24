@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="web/Escola.Web.csproj" />
+  <Project Path="testes/Escola.Testes.csproj" />
+  <Project Path="console/Academico.csproj" />
+</Solution>
